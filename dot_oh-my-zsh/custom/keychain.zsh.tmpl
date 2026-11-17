@@ -1,5 +1,5 @@
 KEYCHAIN_KEYS=(
-    ~/.ssh/id_rsa
+    ~/.ssh/id_ed25519
 )
 {{- /*
   keychain changed its command-line syntax in version 3: keys are loaded with
@@ -8,7 +8,7 @@ KEYCHAIN_KEYS=(
 */ -}}
 {{- if lookPath "keychain" -}}
 {{-   if eq .chezmoi.osRelease.id "fedora" }}
-eval "$(keychain add --eval "${KEYCHAIN_KEYS[@]}" "gpgs:99779B18")"
+eval "$(keychain add --eval "${KEYCHAIN_KEYS[@]}" "gpgs:224340E7")"
 {{-   else }}
 eval "$(keychain --eval --quiet --agents ssh,gpg "${KEYCHAIN_KEYS[@]}" 99779B18)"
 # pinentry-tty needs to know which terminal to prompt on.  Without GPG_TTY,

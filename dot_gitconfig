@@ -1,7 +1,7 @@
 [user]
     name = Alex Wood
     email = awood@redhat.com
-    signingkey = 298D1D5499779B18
+    signingkey = F24FFCE4224340E7
 
 [core]
     excludesfile = ~/.gitignore
