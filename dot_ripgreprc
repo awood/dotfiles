@@ -1,5 +1,3 @@
---max-columns=300
---max-columns-preview
 --glob=!.local/share/containers/storage/
 --glob=!.git/objects/
 --glob=!.git/tags
