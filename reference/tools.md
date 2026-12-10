@@ -27,6 +27,7 @@ I've listed less used tools here so I don't forget about them!
 * `podman-tui` - podman TUI
 * `posting` - TUI version of postman
 * `qsv` - CSV file Swiss army knife
+* `rc` - like Midnight Commander
 * `rexi` - RegEx testing tool
 * `spf` - like Midnight Commander
 * `systemd-manager-tui` - manage systemd units
